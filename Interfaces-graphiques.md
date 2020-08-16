@@ -10,5 +10,5 @@ Cette fenêtre contient les différentes règles du jeu.
 
 ## Ecran du blackjack
 
-Sur la fenêtre d’accueil, si on clique sur le bouton "Start Game", toutes les fenêtre actuelles de l'application se ferment (accueil et règles).
+Sur la fenêtre d’accueil, si on clique sur le bouton "Start Game", toutes les fenêtres actuelles de l'application se ferment (accueil et règles).
 Alors une nouvelle fenêtre dans laquelle se déroulera la partie s'ouvre.
