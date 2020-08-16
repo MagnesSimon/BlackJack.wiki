@@ -22,6 +22,6 @@
 
 ### D. Bilan
 * [D.1 Conclusion sur le résultat obtenu](https://github.com/MagnesSimon/BlackJack/wiki/Conclusion-sur-le-r%C3%A9sultat-obtenu)
-* [D.2 Conclusion su mes apprentissages](https://github.com/MagnesSimon/BlackJack/wiki/Conclusion-sur-mes-apprentissages)
+* [D.2 Conclusion sur mes apprentissages](https://github.com/MagnesSimon/BlackJack/wiki/Conclusion-sur-mes-apprentissages)
 * [D.3 Points forts et pistes d'améliorations](https://github.com/MagnesSimon/BlackJack/wiki/Points-forts-et-piste-d'am%C3%A9lioration)
 * [D.4 Bonus](https://github.com/MagnesSimon/BlackJack/wiki/Bonus)
