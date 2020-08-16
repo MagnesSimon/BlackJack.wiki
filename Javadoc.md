@@ -1,1 +1,2 @@
-Dans cette application, les mé
+Dans cette application, les méthodes sont toutes commentées le plus précisément possible avec l'utilisation des attribut "@param" et "@return" lorsque cela est nécessaire afin que la documentation du projet donne le maximum d'information sur chacune des méthode.
+La javadoc à été générée à la fin du développement. 
